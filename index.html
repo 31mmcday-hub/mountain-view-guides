@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A friendly guide to help incoming sixth graders feel ready for middle school.">
+  <title>Middle School Survival Guide | Mountain View</title>
+  <style>
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #222; background: #fffdf5; line-height: 1.55; }
+    a { color: inherit; }
+    .topbar { background: #243b63; color: white; border-bottom: 4px solid #f6c453; }
+    .navwrap { max-width: 1000px; margin: auto; padding: 14px 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; justify-content: space-between; }
+    .brand { font-weight: bold; text-decoration: none; font-size: 1.05rem; }
+    .brand span { color: #f6c453; }
+    nav { display: flex; flex-wrap: wrap; gap: 6px; }
+    nav a { text-decoration: none; color: white; font-size: .9rem; padding: 6px 9px; border-radius: 5px; }
+    nav a:hover { background: #405d8b; }
+    .hero { background: #dcecff; border-bottom: 3px solid #aac8ee; color: #203453; }
+    .hero-inner { max-width: 1000px; margin: auto; padding: 42px 20px; display: grid; grid-template-columns: 1.4fr .6fr; gap: 20px; align-items: center; }
+    .eyebrow { display: inline-block; background: #fff2c9; color: #5b4510; border: 1px solid #e7c86d; border-radius: 5px; padding: 4px 9px; font-size: .82rem; font-weight: bold; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.08; margin: 14px 0; }
+    .hero p { max-width: 650px; font-size: 1.05rem; }
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .btn { display: inline-block; padding: 9px 14px; border-radius: 6px; text-decoration: none; font-weight: bold; border: 2px solid #243b63; }
+    .btn-primary { background: #f6c453; color: #222; }
+    .btn-outline { background: white; color: #243b63; }
+    .hero-art { min-height: 180px; display: grid; place-items: center; position: relative; }
+    .big-icon { width: 155px; height: 155px; display: grid; place-items: center; border-radius: 18px; background: white; border: 3px solid #aac8ee; font-size: 5rem; }
+    .floating { position: absolute; background: #fff; color: #243b63; padding: 6px 9px; border: 1px solid #aac8ee; border-radius: 6px; font-weight: bold; font-size: .85rem; }
+    .float-one { top: 4px; right: 0; } .float-two { bottom: 4px; left: 0; }
+    main { max-width: 1000px; margin: auto; padding: 24px 20px 55px; }
+    .welcome-strip { background: #fff; border: 2px solid #d7e2f0; border-radius: 10px; padding: 16px; display: flex; gap: 12px; align-items: center; }
+    .welcome-strip .emoji { font-size: 1.8rem; } .welcome-strip p { margin: 2px 0 0; color: #555; }
+    .section-heading { margin: 42px 0 16px; }
+    .section-heading .kicker { color: #345b91; font-weight: bold; font-size: .8rem; }
+    h2 { color: #243b63; font-size: 1.8rem; margin: 4px 0; }
+    .section-heading p { margin: 0; color: #555; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+    .card { background: white; border: 2px solid #d7e2f0; border-radius: 10px; padding: 17px; }
+    .card h3 { margin: 0 0 8px; color: #243b63; font-size: 1.15rem; }
+    .card p { margin: 0 0 8px; } .card ul { margin: 8px 0 0; padding-left: 21px; } .card li { margin: 5px 0; }
+    .card-icon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 8px; background: #eaf3ff; font-size: 1.3rem; margin-bottom: 9px; }
+    .tip-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+    .tip { background: white; border: 2px solid #d7e2f0; border-radius: 8px; padding: 12px; display: flex; gap: 10px; align-items: flex-start; }
+    .tip strong { color: #345b91; } .tip p { margin: 0; }
+    .callout { margin-top: 16px; padding: 13px 15px; background: #fff2c9; border-left: 4px solid #e4b83e; border-radius: 5px; }
+    .final { margin-top: 45px; padding: 28px 20px; border: 3px solid #aac8ee; border-radius: 12px; background: #dcecff; color: #203453; text-align: center; }
+    .final h2 { color: #243b63; } .final p { max-width: 700px; margin: 10px auto; }
+    footer { text-align: center; color: #555; padding: 20px 15px 30px; font-size: .9rem; }
+    .backtop { display: inline-block; margin-top: 8px; color: #345b91; font-weight: bold; }
+    @media (max-width: 700px) { .hero-inner { grid-template-columns: 1fr; } .hero-art { min-height: 160px; } .grid, .tip-list { grid-template-columns: 1fr; } .navwrap { align-items: flex-start; flex-direction: column; } }
+    @media print { .topbar, .hero-buttons, .backtop { display: none; } .hero { background: white; } .hero-art { display: none; } .card { break-inside: avoid; } }
+
+  </style>
+</head>
+<body>
+  <header class="topbar" id="top">
+    <div class="navwrap">
+      <a class="brand" href="#top">MOUNTAIN VIEW <span>✦</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#welcome">Welcome</a><a href="#success">Schoolwork</a><a href="#time">Time</a>
+        <a href="#friends">Friends</a><a href="#rules">Rules</a><a href="#involved">Activities</a>
+        <a href="#tips">8th Grade Tips</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">Your guide to a great start</span>
+        <h1>Middle School.<br>You've Got This.</h1>
+        <p>Starting sixth grade is a big change, but you don't have to figure everything out on your own. Use this guide to get organized, meet people, and make the most of Mountain View Middle School.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#welcome">Start exploring ↓</a>
+          <a class="btn btn-outline" href="#tips">See the 8th grade tips</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="big-icon">🎒</div>
+        <div class="floating float-one">New year, new chances ✨</div>
+        <div class="floating float-two">Be curious. Be kind. Be you.</div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="welcome-strip">
+      <div class="emoji">👋</div>
+      <div><strong>Welcome to Mountain View!</strong><p>You may feel excited, nervous, or both. That's normal. Everyone is learning, and there are people at school who can help you.</p></div>
+    </div>
+
+    <section id="welcome">
+      <div class="section-heading"><span class="kicker">01 · Start here</span><h2>Welcome to Mountain View</h2><p>Get ready for a new school year and a new experience.</p></div>
+      <div class="card">
+        <h3>What can you expect?</h3>
+        <p>Middle school may have more classes, different teachers, new classmates, and more responsibility than elementary school. You will get chances to learn new subjects, discover what you enjoy, and become more independent.</p>
+        <ul>
+          <li>You may move to a different classroom for each subject.</li>
+          <li>Each teacher may have their own routines and expectations.</li>
+          <li>You will have opportunities to make friends and try new activities.</li>
+          <li>If you get confused, ask a teacher or another trusted adult for help.</li>
+        </ul>
+        <div class="callout"><strong>Remember:</strong> You do not have to know everything on the first day. Take it one step at a time!</div>
+      </div>
+    </section>
+
+    <section id="success">
+      <div class="section-heading"><span class="kicker">02 · Do your best</span><h2>Academic Success</h2><p>Small habits can make schoolwork much easier.</p></div>
+      <div class="grid">
+        <article class="card"><div class="card-icon">📚</div><h3>Stay organized</h3><ul><li>Use a planner or calendar for assignments and due dates.</li><li>Keep papers in the correct folder or binder section.</li><li>Pack your backpack before going to bed.</li></ul></article>
+        <article class="card"><div class="card-icon">✏️</div><h3>Homework and studying</h3><ul><li>Choose a quiet place where you can focus.</li><li>Break big assignments into smaller steps.</li><li>Review class notes a little at a time instead of waiting until the last minute.</li></ul></article>
+        <article class="card"><div class="card-icon">🧠</div><h3>Prepare for tests</h3><ul><li>Start reviewing a few days before a test.</li><li>Practice with notes, examples, and study guides.</li><li>Get enough sleep and arrive ready to focus.</li></ul></article>
+        <article class="card"><div class="card-icon">🙋</div><h3>Ask teachers for help</h3><ul><li>Ask questions when directions are confusing.</li><li>Explain which part you do not understand.</li><li>Ask about extra help or a time to talk if you need it.</li></ul></article>
+      </div>
+    </section>
+
+    <section id="time">
+      <div class="section-heading"><span class="kicker">03 · Find your rhythm</span><h2>Time Management</h2><p>Having a plan helps you balance school, activities, and free time.</p></div>
+      <div class="grid">
+        <article class="card"><div class="card-icon">🗓️</div><h3>Manage multiple classes</h3><ul><li>Write down assignments for every class.</li><li>Check your planner at the beginning and end of each day.</li><li>Keep materials together so you can find them quickly.</li></ul></article>
+        <article class="card"><div class="card-icon">⏰</div><h3>Keep track of due dates</h3><ul><li>Record the due date as soon as you receive an assignment.</li><li>Set reminders for larger projects.</li><li>Try to finish early so you have time to check your work.</li></ul></article>
+      </div>
+      <div class="callout"><strong>Balance tip:</strong> Make time for homework, sleep, family, friends, hobbies, and activities. If your schedule feels too full, talk with a trusted adult about making a plan.</div>
+    </section>
+
+    <section id="friends">
+      <div class="section-heading"><span class="kicker">04 · Be a good teammate</span><h2>Friendships and Social Skills</h2><p>Good friendships grow when people feel respected and included.</p></div>
+      <div class="grid">
+        <article class="card"><div class="card-icon">🤝</div><h3>Making new friends</h3><ul><li>Say hello and introduce yourself.</li><li>Ask someone about their interests.</li><li>Join a group activity or sit with someone new.</li><li>Be yourself—real friends respect you for who you are.</li></ul></article>
+        <article class="card"><div class="card-icon">💛</div><h3>Respect everyone</h3><ul><li>Listen when others are speaking.</li><li>Include people instead of leaving them out.</li><li>Respect differences in interests, opinions, and backgrounds.</li><li>Think before posting or sending messages online.</li></ul></article>
+        <article class="card"><div class="card-icon">🗣️</div><h3>Handle disagreements</h3><ul><li>Stay calm and let each person explain.</li><li>Use respectful words and listen to the other side.</li><li>Apologize if you make a mistake.</li><li>Ask a trusted adult for help if a problem continues or someone feels unsafe.</li></ul></article>
+        <article class="card"><div class="card-icon">🛡️</div><h3>Handle peer pressure</h3><ul><li>You can say, “No, I'm not doing that.”</li><li>You do not need to do something just to fit in.</li><li>Walk away from situations that feel wrong.</li><li>Talk to an adult you trust when you need support.</li></ul></article>
+      </div>
+    </section>
+
+    <section id="rules">
+      <div class="section-heading"><span class="kicker">05 · Help everyone learn</span><h2>School Rules and Expectations</h2><p>Follow your school's official handbook and your teachers' directions. These are helpful everyday reminders.</p></div>
+      <div class="grid">
+        <article class="card"><div class="card-icon">🏫</div><h3>In the classroom</h3><ul><li>Arrive on time and bring what you need.</li><li>Listen when the teacher or a classmate is speaking.</li><li>Follow directions and participate respectfully.</li><li>Keep your workspace clean.</li></ul></article>
+        <article class="card"><div class="card-icon">🚶</div><h3>In the hallways</h3><ul><li>Walk and keep moving safely.</li><li>Be aware of other students and give people space.</li><li>Use a respectful voice.</li><li>Follow staff directions.</li></ul></article>
+        <article class="card"><div class="card-icon">🍎</div><h3>In the cafeteria</h3><ul><li>Follow the lunchroom routine.</li><li>Use good manners and keep your area clean.</li><li>Respect everyone's space.</li><li>Put trash and recycling where they belong.</li></ul></article>
+        <article class="card"><div class="card-icon">💻</div><h3>Use technology responsibly</h3><ul><li>Use school devices for approved learning activities.</li><li>Keep passwords private.</li><li>Be kind in messages and online discussions.</li><li>Ask before taking or sharing someone's photo.</li></ul></article>
+      </div>
+      <div class="callout"><strong>Important:</strong> Check the official Mountain View student handbook or ask a teacher for exact rules about phones, passes, dress code, and technology.</div>
+    </section>
+
+    <section id="involved">
+      <div class="section-heading"><span class="kicker">06 · Try something new</span><h2>Getting Involved</h2><p>Activities are a great way to meet people and find something you enjoy.</p></div>
+      <div class="grid">
+        <article class="card"><div class="card-icon">🏀</div><h3>Clubs, sports, and activities</h3><p>Look for clubs, sports teams, music, art, service projects, or other activities offered by your school. Ask a teacher or check school announcements to learn what is available.</p></article>
+        <article class="card"><div class="card-icon">🌟</div><h3>Meet new people</h3><ul><li>Talk to classmates during group projects.</li><li>Try a club that matches one of your interests.</li><li>Be friendly to people you have not met yet.</li></ul></article>
+      </div>
+      <div class="callout"><strong>Why get involved?</strong> You can build confidence, learn new skills, make friends, and discover interests you did not know you had. You do not have to be the best at something to try it.</div>
+    </section>
+
+    <section id="tips">
+      <div class="section-heading"><span class="kicker">07 · Advice from 8th grade</span><h2>8 Tips We Wish We Knew</h2><p>Keep these reminders in mind as you start middle school.</p></div>
+      <div class="tip-list">
+        <div class="tip"><strong>01</strong><p><b>Stay organized.</b> A planner and folders can save you from missing assignments.</p></div>
+        <div class="tip"><strong>02</strong><p><b>Ask for help.</b> Teachers are there to help you learn, so speak up when you are confused.</p></div>
+        <div class="tip"><strong>03</strong><p><b>Be yourself.</b> You do not need to change who you are to make friends.</p></div>
+        <div class="tip"><strong>04</strong><p><b>Do not wait until the last minute.</b> Start projects early and work on them a little at a time.</p></div>
+        <div class="tip"><strong>05</strong><p><b>Be kind.</b> A small act of kindness can make someone's day better.</p></div>
+        <div class="tip"><strong>06</strong><p><b>Try new things.</b> You might find a sport, club, or hobby you really enjoy.</p></div>
+        <div class="tip"><strong>07</strong><p><b>Learn from mistakes.</b> One rough quiz or awkward day does not define you.</p></div>
+        <div class="tip"><strong>08</strong><p><b>Take care of yourself.</b> Get sleep, eat regular meals, and make time to relax.</p></div>
+      </div>
+    </section>
+
+    <section class="final" id="final">
+      <span class="eyebrow">08 · Final words of advice</span>
+      <h2>Your Middle School Story Starts Now!</h2>
+      <p>Middle school is a chance to learn, grow, meet new people, and discover what makes you special. Some days will be easy and some may be challenging, but you can handle them one step at a time. Be respectful, stay curious, work hard, and do not be afraid to ask for help.</p>
+      <p><strong>You've got this. Make your next chapter a great one!</strong> 🎉</p>
+      <a class="btn btn-primary" href="#top">Back to the top ↑</a>
+    </section>
+  </main>
+
+  <footer>
+    Made as a student guide for incoming 6th graders · Mountain View Middle School
+    <br><a class="backtop" href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
